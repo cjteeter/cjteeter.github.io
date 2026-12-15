@@ -18,10 +18,10 @@ description: Sports. Data. Cognition.
 # List of links in the navigation bar
 navbar-links:
     About: "about"
+    Shiny Apps: "applications"
     Portfolio: "writing_portfolio"
-    Apps: "applications"
     Archive: "archive"
-    Contact: "contact"
+#    Contact: "contact"
 # nav-search: "search"
 
 
@@ -55,7 +55,7 @@ footer-links-active:
   email: true
   twitter: false
   github: true
-  rss: true
+  rss: false
   facebook: false
   google-plus: false
   reddit: false
@@ -70,8 +70,8 @@ footer-links-active:
 
 # Share links to show in posts
 share-links-active:
-  twitter: true
-  facebook: true
+  twitter: false
+  facebook: false
   google: false
   linkedin: false
 
@@ -119,8 +119,8 @@ defaults:
       layout: "post"
       archive: true
       comments: false
-      social-share: true
-      subscribe: true
+      social-share: false
+      subscribe: false
 
   -
     scope:

@@ -7,9 +7,6 @@ show-avatar: true
 
 ---
 
-For more complete records of my academic career, see the PDF versions of my <a href = "/assets/Teeter_CV_January_2025.pdf" target = "_blank">curriculum vitae</a> and <a href = "/assets/Teeter_TeachingDossier_July2015.pdf" target = "_blank">teaching dossier</a>.
-
-
 # Research 
 
 ### Teaching and Learning
@@ -25,7 +22,7 @@ Second, what are the ideal approaches for integrating technology (e.g., slidewar
 
 Third, can academic skills be taught in a standardized course/program to first-year students to ease their transition into post-secondary education?  The first year represents a significant life transition for students, as they must adjust to new academic, social, environmental and personal demands. This transition could be facilitated by skills that are typically not explicitly taught in the classroom (e.g. time management, note-taking, test-taking, and self-regulation). Teaching students these skills early in their academic careers could have direct effects on performance and sense of self-efficacy, leading to improvements in academic outcomes and progress to graduation. In collaboration with various support systems on the McMaster University campus, I examined the influence of a facilitated learning group program that explicitly taught transferable academic skills to first year students.
 
-This research was conducted under the supervision of <a href = "https://twitter.com/ProfJoeKim" target = "_blank"> Dr. Joe Kim</a>. Below, I have provided links to a recent lecture that Joe gave related to the research conducted in our lab, and to media coverage of the research that we conducted.
+This research was conducted under the supervision of <a href = "https://execed.degroote.mcmaster.ca/profiles/joe-kim/" target = "_blank"> Dr. Joe Kim</a>. Below, I have provided links to a lecture that Joe gave related to the research conducted in our lab, and to media coverage of the research that we conducted.
 
 - Lecture - <a href = "http://www.youtube.com/watch?v=7znKw2Ir7iM" target = "_blank"> The Science of Instructional Design and University 2.0</a>. [starts at 13:10]
 - Article in the Toronto Star - <a href = "http://www.thestar.com/news/gta/education/article/1250342--ontario-considers-sweeping-change-to-colleges-and-universities" target = "_blank"> Ontario considers sweeping change to colleges and universities</a>.
@@ -50,8 +47,6 @@ This research was conducted under the supervision of <a href = "http://vr.mcmast
 
 
 # Teaching
-
-If you missed the link to my teaching dossier at the top, you can get it [here]({{site.url}}/assets/Teeter_TeachingDossier_July2015.pdf).
 
 My teaching philosophy has emerged through my time as an undergraduate at Mount Allison University, and my training as a teaching assistant, graduate student, and course instructor. My focus as an instructor is on challenging students, motivating them to feel confident in their abilities, and ideally instilling a desire for learning. I integrate evidence-based principles into my courses in order to be a positive influence on students and fellow educators throughout the learning process.
 

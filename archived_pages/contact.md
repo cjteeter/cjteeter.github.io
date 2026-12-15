@@ -3,6 +3,7 @@ layout: page
 title: Contact
 use-site-title: true
 show-avatar: true
+published: false
 ---
 
 I am always open to receiving feedback on my work. If you have questions, comments, or concerns about anything I have written, developed, and/or aspects of this site, please do not hesitate to let me know. 
