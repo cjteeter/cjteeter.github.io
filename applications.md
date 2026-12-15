@@ -79,4 +79,4 @@ tr, td {
 
 <br/>
 
-Please [contact me]({{site.url}}/contact/) if an application is not working and/or you have suggestions for improvement.
+If an application is not working and/or you have suggestions for improvement, please contact me via Email using the colourful link below.
